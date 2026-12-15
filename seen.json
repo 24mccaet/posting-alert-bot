@@ -1,1 +1,59 @@
-{}
+{
+ "fail_streak": {
+  "Ares Management": 1,
+  "Bain Capital": 1,
+  "Guggenheim": 1,
+  "Huntington": 0,
+  "Lincoln International": 0,
+  "Morgan Stanley": 1,
+  "Piper Sandler": 0,
+  "Wells Fargo": 0,
+  "William Blair": 0
+ },
+ "seen": {
+  "Huntington": {
+   "/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049": "Capstone Partners - Summer Internship 2028",
+   "/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820": "July 2027 Corporate Banking Analyst",
+   "/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772": "2027 Financial Sponsors Group Analyst (Full- Time)"
+  },
+  "Lincoln International": {
+   "8348465": "2028 Summer Analyst Intern | M&A",
+   "8348492": "2028 Summer Analyst Intern | CAG",
+   "8348513": "2028 Summer Analyst Intern | PFA",
+   "8417980": "Analyst, Capital Advisory (Restructuring)"
+  },
+  "Piper Sandler": {
+   "/job/Atlanta-GA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Atlanta--GA_R-100778": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Atlanta, GA",
+   "/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Birmingham, MI",
+   "/job/Boston-MA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Boston--MA_R-100781": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Boston, MA",
+   "/job/Charlotte-2-NC/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Charlotte--NC_R-100782": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Charlotte, NC",
+   "/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Chicago, IL",
+   "/job/Houston-4-TX-Main-Street/Investment-Banking-Analyst---Financial-Services---Depositories_R-100762": "Investment Banking Analyst - Financial Services - Depositories",
+   "/job/Minneapolis-MN---HQ/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Minneapolis--MN_R-100784": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Minneapolis, MN",
+   "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Capital Solutions",
+   "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---New-York--NY_R-100785": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 New York, NY",
+   "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Private Funds Group",
+   "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Secondary Capital Advisory",
+   "/job/San-Francisco-CA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---San-Francisco--CA_R-100786": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 San Francisco, CA",
+   "/job/Tysons-Corner-VA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Tysons-Corner--VA_R-100787": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Tysons Corner, VA"
+  },
+  "Wells Fargo": {
+   "/job/IRVING-TX/XMLNAME-2027-Commercial-Banking-Early-Career-Development-Program_R-572756": "2027\u00a0Commercial Banking Early Career Development Program",
+   "/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": "2028 Investment Banking Summer Internship \u2013 Early Careers",
+   "/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
+   "/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770": "2028 Investment Banking Summer Internship \u2013 Early Careers (Toronto)",
+   "/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": "2028 Investment Banking Summer Internship \u2013 Early Careers (Chicago/DC)"
+  },
+  "William Blair": {
+   "5279333007": "2028 Investment Banking Summer Analyst",
+   "5279425007": "2028 Investment Banking Summer Analyst, Secondary Advisory",
+   "5279426007": "2028 Investment Banking Summer Analyst, Financial Sponsors Group",
+   "5279427007": "2028 Investment Banking Summer Analyst, Life Sciences",
+   "5279428007": "2028 Investment Banking Summer Analyst, Fund Placement",
+   "5280560007": "2028 Investment Banking Summer Analyst, Leveraged Finance",
+   "5280561007": "2028 Investment Banking Summer Analyst, Private Capital Markets",
+   "5280562007": "2028 Investment Banking Summer Analyst, Equity Capital Markets",
+   "5280570007": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory"
+  }
+ }
+}
