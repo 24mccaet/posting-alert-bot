@@ -1,16 +1,28 @@
 {
  "fail_streak": {
-  "Ares Management": 1,
-  "Bain Capital": 1,
-  "Guggenheim": 1,
+  "Ares Management": 0,
+  "Bain Capital": 0,
+  "Guggenheim": 0,
   "Huntington": 0,
   "Lincoln International": 0,
-  "Morgan Stanley": 1,
+  "Morgan Stanley": 0,
   "Piper Sandler": 0,
   "Wells Fargo": 0,
   "William Blair": 0
  },
  "seen": {
+  "Ares Management": {
+   "/job/New-York-NY/Analyst--Private-Equity-Secondaries_R8076": "Analyst, Private Equity Secondaries",
+   "/job/New-York-NY/XMLNAME-2028-Summer-Intern_R8842": "2028 Summer Intern"
+  },
+  "Bain Capital": {
+   "/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454": "2028 Real Estate Summer Analyst",
+   "/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440": "2028 Special Situations Summer Analyst",
+   "/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1": "2028 Summer Analyst, Path into Private Equity"
+  },
+  "Guggenheim": {
+   "/job/Richmond-VA--US/XMLNAME-2026-Guggenheim-Securities-Investment-Banking-Analyst---Healthcare-Services--Pharma-Services-_14833": "2026 Guggenheim Securities Investment Banking Analyst - Healthcare Services (Pharma Services)"
+  },
   "Huntington": {
    "/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049": "Capstone Partners - Summer Internship 2028",
    "/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820": "July 2027 Corporate Banking Analyst",
@@ -22,6 +34,7 @@
    "8348513": "2028 Summer Analyst Intern | PFA",
    "8417980": "Analyst, Capital Advisory (Restructuring)"
   },
+  "Morgan Stanley": {},
   "Piper Sandler": {
    "/job/Atlanta-GA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Atlanta--GA_R-100778": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Atlanta, GA",
    "/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Birmingham, MI",
