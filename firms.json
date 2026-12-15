@@ -1,0 +1,115 @@
+{
+  "_help": "Each firm is checked every run. type: workday | greenhouse. Set enabled=false to pause one. Titles must match 'include' and not match 'exclude' (regex, case-insensitive). exclude_locations drops postings whose location matches (regex).",
+  "include": "(investment bank|summer analyst|summer intern|analyst program|analyst class|full[- ]time analyst|early career|campus|2027|2028|private equity|leveraged finance|m&a|mergers|restructuring|capital markets|corporate finance|financial sponsors|valuation|transaction advisory)",
+  "exclude": "(vice president|director|managing director|senior|lead |principal|\\bVP\\b|experienced|lateral|associate(?! program)|technology|software|engineer|developer|cyber|data scien|operations|compliance|audit|SOX|IT |representative|relationship manager|coordinator|social media|marketing|portfolio manager|business control|risk|summer associate|recruiter|administrative|assistant)",
+  "firms": [
+    {
+      "name": "Piper Sandler",
+      "type": "workday",
+      "base": "https://pipersandler.wd501.myworkdayjobs.com",
+      "tenant": "pipersandler",
+      "site": "Piper_Sandler_Careers",
+      "searches": [
+        "2027",
+        "2028",
+        "investment banking analyst"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Wells Fargo",
+      "type": "workday",
+      "base": "https://wd1.myworkdaysite.com",
+      "tenant": "wf",
+      "site": "WellsFargoJobs",
+      "searches": [
+        "2027 investment banking",
+        "2028 investment banking",
+        "investment banking analyst"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Morgan Stanley",
+      "type": "workday",
+      "base": "https://ms.wd5.myworkdayjobs.com",
+      "tenant": "ms",
+      "site": "External",
+      "searches": [
+        "2027",
+        "2028",
+        "investment banking"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Guggenheim",
+      "type": "workday",
+      "base": "https://guggenheim.wd1.myworkdayjobs.com",
+      "tenant": "guggenheim",
+      "site": "Guggenheim_Careers",
+      "searches": [
+        "2027",
+        "2028",
+        "investment banking"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Huntington",
+      "type": "workday",
+      "base": "https://huntington.wd12.myworkdayjobs.com",
+      "tenant": "huntington",
+      "site": "HNBcareers",
+      "searches": [
+        "2027",
+        "2028",
+        "capital markets",
+        "investment banking"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Ares Management",
+      "type": "workday",
+      "base": "https://aresmgmt.wd1.myworkdayjobs.com",
+      "tenant": "aresmgmt",
+      "site": "External",
+      "searches": [
+        "2027",
+        "2028",
+        "private equity analyst"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Bain Capital",
+      "type": "workday",
+      "base": "https://baincapital.wd1.myworkdayjobs.com",
+      "tenant": "baincapital",
+      "site": "External_Public",
+      "searches": [
+        "2027",
+        "2028",
+        "private equity analyst"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "William Blair",
+      "type": "greenhouse",
+      "board": "williamblair",
+      "enabled": true
+    },
+    {
+      "name": "Lincoln International",
+      "type": "greenhouse",
+      "board": "lincolninternational",
+      "enabled": true
+    }
+  ],
+  "not_yet_supported": [
+    "JPMorgan, Goldman Sachs, Citi, Moelis, Evercore, KKR, Stout, Fifth Third, KeyBanc, Baird, Bank of America, Brown Gibbons Lang, Vista: their job sites need a different connector or the right Workday address. Use each bank's own email job alerts for these until they're added."
+  ],
+  "exclude_locations": "(India|Mumbai|Bangalore|France|Paris|England|London|United Kingdom|Germany|Hong Kong|Singapore|Japan|Tokyo|Australia)"
+}
