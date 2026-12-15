@@ -26,7 +26,7 @@ LOG_MD = os.path.join(HERE, "new_postings_log.md")
 UA = "Mozilla/5.0 (compatible; posting-alert-bot/1.0)"
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
-FAIL_ALERT_AFTER = 8  # tell you if one firm fails this many runs in a row (~2 hours at 15 min)
+FAIL_ALERT_AFTER = 96  # tell you once if one firm fails this many runs in a row (~1 day at 15 min)
 
 
 def http_json(url, payload=None, timeout=25):
@@ -35,7 +35,7 @@ def http_json(url, payload=None, timeout=25):
     if payload is not None:
         data = json.dumps(payload).encode()
         headers["Content-Type"] = "application/json"
-    for wait in (10, 30, 60, None):  # if a site says "slow down" (429) or hiccups (5xx), wait and retry
+    for wait in (5, 15, None):  # if a site says "slow down" (429) or hiccups (5xx), wait briefly and retry; then skip it until next run
         req = urllib.request.Request(url, data=data, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -115,7 +115,7 @@ def main():
     first_run = not seen
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    current, new_found, errors = {}, [], []
+    current, new_found, errors, baselined = {}, [], [], []
     for f in cfg["firms"]:
         if not f.get("enabled", True):
             continue
@@ -134,11 +134,17 @@ def main():
         matches = [j for j in jobs if inc.search(j["title"]) and not exc.search(j["title"])
                    and not exc_loc.search(j["location"] + " " + j["title"])]
         current[name] = matches
+        # The first time a firm is reached, its open postings become the baseline (no alerts),
+        # so a site that was blocked earlier doesn't flood you with old postings when it comes back.
+        firm_is_new = name not in seen
         firm_seen = seen.setdefault(name, {})
         for j in matches:
             if j["id"] not in firm_seen:
                 firm_seen[j["id"]] = j["title"]
-                new_found.append((name, j))
+                if not firm_is_new:
+                    new_found.append((name, j))
+        if firm_is_new and not first_run:
+            baselined.append(f"{name} ({len(matches)})")
 
     # alerts
     if first_run:
@@ -148,6 +154,8 @@ def main():
              f"(see postings.md). You'll get a ping for every new one from here on.",
              tags="white_check_mark")
     else:
+        if baselined:
+            print("Now also watching:", ", ".join(baselined))
         for name, j in new_found:
             push(f"🆕 {name}: new posting",
                  f"{j['title']}\n📍 {j['location']}", click=j["url"], priority=4)

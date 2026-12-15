@@ -11,8 +11,7 @@
       "site": "Piper_Sandler_Careers",
       "searches": [
         "2027",
-        "2028",
-        "investment banking analyst"
+        "2028"
       ],
       "enabled": true
     },
@@ -23,9 +22,8 @@
       "tenant": "wf",
       "site": "WellsFargoJobs",
       "searches": [
-        "2027 investment banking",
-        "2028 investment banking",
-        "investment banking analyst"
+        "2027",
+        "2028"
       ],
       "enabled": true
     },
@@ -37,8 +35,7 @@
       "site": "External",
       "searches": [
         "2027",
-        "2028",
-        "investment banking"
+        "2028"
       ],
       "enabled": true
     },
@@ -50,8 +47,7 @@
       "site": "Guggenheim_Careers",
       "searches": [
         "2027",
-        "2028",
-        "investment banking"
+        "2028"
       ],
       "enabled": true
     },
@@ -63,9 +59,7 @@
       "site": "HNBcareers",
       "searches": [
         "2027",
-        "2028",
-        "capital markets",
-        "investment banking"
+        "2028"
       ],
       "enabled": true
     },
@@ -77,8 +71,7 @@
       "site": "External",
       "searches": [
         "2027",
-        "2028",
-        "private equity analyst"
+        "2028"
       ],
       "enabled": true
     },
@@ -90,8 +83,7 @@
       "site": "External_Public",
       "searches": [
         "2027",
-        "2028",
-        "private equity analyst"
+        "2028"
       ],
       "enabled": true
     },
