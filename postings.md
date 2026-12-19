@@ -2,6 +2,9 @@
 
 | Firm | Title | Location | Link |
 |---|---|---|---|
+| Bain Capital | 2028 Real Estate Summer Analyst | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454) |
+| Bain Capital | 2028 Special Situations Summer Analyst | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440) |
+| Bain Capital | 2028 Summer Analyst, Path into Private Equity | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1) |
 | Huntington | Capstone Partners - Summer Internship 2028 | 6 Locations | [open](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) |
 | Lincoln International | 2028 Summer Analyst Intern | CAG | Chicago, IL; New York, NY; Los Angeles, CA | [open](http://www.lincolninternational.com/greenhouse/?gh_jid=8348492) |
 | Lincoln International | 2028 Summer Analyst Intern | M&A | Chicago, IL; New York, NY; Los Angeles, CA; San Francisco, CA; Richmond, VA; Dallas, TX | [open](http://www.lincolninternational.com/greenhouse/?gh_jid=8348465) |
@@ -19,6 +22,10 @@
 | Piper Sandler | Campus Recruiting – 2028 Investment Banking Summer Analyst – San Francisco, CA | San Francisco, CA | [open](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/San-Francisco-CA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---San-Francisco--CA_R-100786) |
 | Piper Sandler | Campus Recruiting – 2028 Investment Banking Summer Analyst – Secondary Capital Advisory | New York, NY | [open](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812) |
 | Piper Sandler | Campus Recruiting – 2028 Investment Banking Summer Analyst – Tysons Corner, VA | Tysons Corner, VA | [open](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Tysons-Corner-VA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Tysons-Corner--VA_R-100787) |
+| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers | 2 Locations | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) |
+| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (California) | 2 Locations | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) |
+| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | 2 Locations | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) |
+| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Toronto) | Toronto, Canada | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770) |
 | William Blair | 2028 Investment Banking Summer Analyst | Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279333007) |
 | William Blair | 2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory | New York, New York; San Francisco, California | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5280570007) |
 | William Blair | 2028 Investment Banking Summer Analyst, Equity Capital Markets | Chicago, Illinois, United States; New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5280562007) |
@@ -30,8 +37,4 @@
 | William Blair | 2028 Investment Banking Summer Analyst, Secondary Advisory | New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279425007) |
 
 ## Could not check this run
-- Wells Fargo: Expecting value: line 1 column 1 (char 0)
-- Morgan Stanley: HTTP Error 429: Too Many Requests
 - Guggenheim: HTTP Error 429: Too Many Requests
-- Ares Management: HTTP Error 429: Too Many Requests
-- Bain Capital: HTTP Error 429: Too Many Requests
