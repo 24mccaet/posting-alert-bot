@@ -4,3 +4,4 @@
 - 2026-12-15 20:32 UTC · **Bain Capital** · 2028 Special Situations Summer Analyst · Boston · [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440)
 - 2026-12-15 20:32 UTC · **Bain Capital** · 2028 Real Estate Summer Analyst · Boston · [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454)
 - 2026-12-15 20:32 UTC · **Bain Capital** · 2028 Summer Analyst, Path into Private Equity · Boston · [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1)
+- 2026-12-21 19:43 UTC · **Lincoln International** · Intern, M&A · Brussels, Belgium · [open](http://www.lincolninternational.com/greenhouse/?gh_jid=8506359)

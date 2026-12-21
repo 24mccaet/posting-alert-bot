@@ -1,11 +1,11 @@
 {
  "fail_streak": {
-  "Ares Management": 8,
-  "Bain Capital": 8,
+  "Ares Management": 0,
+  "Bain Capital": 0,
   "Guggenheim": 0,
   "Huntington": 0,
   "Lincoln International": 0,
-  "Morgan Stanley": 1,
+  "Morgan Stanley": 0,
   "Piper Sandler": 0,
   "Wells Fargo": 0,
   "William Blair": 0
@@ -32,7 +32,8 @@
    "8348465": "2028 Summer Analyst Intern | M&A",
    "8348492": "2028 Summer Analyst Intern | CAG",
    "8348513": "2028 Summer Analyst Intern | PFA",
-   "8417980": "Analyst, Capital Advisory (Restructuring)"
+   "8417980": "Analyst, Capital Advisory (Restructuring)",
+   "8506359": "Intern, M&A"
   },
   "Morgan Stanley": {},
   "Piper Sandler": {
