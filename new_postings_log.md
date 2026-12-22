@@ -5,3 +5,4 @@
 - 2026-12-15 20:32 UTC · **Bain Capital** · 2028 Real Estate Summer Analyst · Boston · [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454)
 - 2026-12-15 20:32 UTC · **Bain Capital** · 2028 Summer Analyst, Path into Private Equity · Boston · [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1)
 - 2026-12-21 19:43 UTC · **Lincoln International** · Intern, M&A · Brussels, Belgium · [open](http://www.lincolninternational.com/greenhouse/?gh_jid=8506359)
+- 2026-12-22 01:54 UTC · **Huntington** · 2027 Finance Rotation Analyst - Commercial FP&A · Columbus, OH · [open](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Finance-Rotation-Analyst_R0074952)

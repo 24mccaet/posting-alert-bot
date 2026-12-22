@@ -1,8 +1,8 @@
 {
  "fail_streak": {
-  "Ares Management": 0,
-  "Bain Capital": 0,
-  "Guggenheim": 0,
+  "Ares Management": 1,
+  "Bain Capital": 1,
+  "Guggenheim": 1,
   "Huntington": 0,
   "Lincoln International": 0,
   "Morgan Stanley": 0,
@@ -26,6 +26,7 @@
   "Huntington": {
    "/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049": "Capstone Partners - Summer Internship 2028",
    "/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820": "July 2027 Corporate Banking Analyst",
+   "/job/Columbus-OH/Finance-Rotation-Analyst_R0074952": "2027 Finance Rotation Analyst - Commercial FP&A",
    "/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772": "2027 Financial Sponsors Group Analyst (Full- Time)"
   },
   "Lincoln International": {
