@@ -36,4 +36,7 @@
 | William Blair | 2028 Investment Banking Summer Analyst, Secondary Advisory | New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279425007) |
 
 ## Could not check this run
+- Morgan Stanley: HTTP Error 429: Too Many Requests
+- Guggenheim: HTTP Error 429: Too Many Requests
+- Ares Management: HTTP Error 429: Too Many Requests
 - Bain Capital: HTTP Error 429: Too Many Requests
