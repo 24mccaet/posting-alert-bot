@@ -37,3 +37,8 @@
 | William Blair | 2028 Investment Banking Summer Analyst, Life Sciences | Chicago, Illinois, United States; New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279427007) |
 | William Blair | 2028 Investment Banking Summer Analyst, Private Capital Markets | Chicago, Illinois, United States | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5280561007) |
 | William Blair | 2028 Investment Banking Summer Analyst, Secondary Advisory | New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279425007) |
+
+## Could not check this run
+- Morgan Stanley: HTTP Error 429: Too Many Requests
+- Guggenheim: HTTP Error 429: Too Many Requests
+- Ares Management: HTTP Error 429: Too Many Requests
