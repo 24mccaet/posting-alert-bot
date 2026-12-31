@@ -1,11 +1,11 @@
 # Posting Alert Bot
 
-Every 15 minutes, this bot checks bank and private equity job sites for new investment banking and PE analyst and intern postings. When it finds one, it sends a push notification to your phone with the firm, the role and a link to apply.
+This bot checks bank and private equity job sites for new **internships in Fall 2027, Spring 2028 and Summer 2028**. When it finds one, it sends a push notification to your phone with the firm, the role and a link to apply.
 
 It runs on GitHub's servers, so your laptop can be off.
 
 ## How it works
-1. GitHub Actions runs `check_postings.py` every 15 minutes.
+1. GitHub Actions runs `check_postings.py` on a schedule. It asks for every 15 minutes, but GitHub often runs it hours apart (see Timing).
 2. The script asks each firm's job system for postings that match your filters in `firms.json`.
 3. It compares the results to `seen.json`, the full list of everything it has already seen.
    Anything posted since the last check gets caught on the next one, so nothing is missed.
@@ -54,15 +54,16 @@ After that, you'll only hear from it when something new appears.
 
 ## Changing what it watches
 Edit `firms.json`:
-- **`include`**: words a title must contain, such as "2028" or "summer analyst."
-- **`exclude`**: words that knock a title out, such as "senior" or "software."
+- **`internship`**: words that mark a title as an internship.
+- **`terms`**: the seasons you want. A title with no date is skipped.
+- **`exclude_always`** and **`exclude_topics`**: words that knock a title out, such as "senior" or "software." Deal-team titles skip the topic list.
 - **`exclude_locations`**: locations to skip, such as overseas offices.
 - **`"enabled": false`** pauses one firm.
 
 To add a Workday firm, open its careers page. A URL like `https://NAME.wd5.myworkdayjobs.com/SITE` gives you `base`, `tenant` (NAME) and `site` (SITE).
 
 ## Good to know
-- **Timing:** GitHub sometimes runs scheduled jobs a few minutes late. Expect alerts within about 15–25 minutes of a posting.
+- **Timing:** GitHub delays scheduled jobs. In December 2026 the runs were about 4 to 8 hours apart, so an alert can come hours after a posting goes up. Nothing is skipped.
 - **Auto-pause:** GitHub pauses schedules in public repos after 60 days with no activity. If alerts stop, go to the Actions tab and re-enable the workflow.
 - **Firm warnings:** if one firm's site changes and the bot can't read it for about 2 hours, you'll get a ⚠️ alert naming that firm.
 - **Grad year:** many "2028 Summer" programs are for students graduating Dec 2028 – June 2029. Check the grad-year line on each posting.

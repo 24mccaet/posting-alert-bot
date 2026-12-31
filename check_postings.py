@@ -102,13 +102,31 @@ def push(title, message, click=None, tags="briefcase", priority=3):
         print(f"(push failed: {e})")
 
 
+# ---------- filter: which postings are worth a ping ----------
+
+def make_filter(cfg):
+    rx = {k: re.compile(cfg[k], re.I) for k in
+          ("internship", "terms", "ignore_years", "deal_team", "exclude_always", "exclude_topics", "exclude_locations")}
+
+    def wanted(job):
+        title = re.sub(r"['\u2019](2[78])\b", r"20\1", job["title"])  # Summer '28 -> Summer 2028
+        if not rx["internship"].search(title):
+            return False
+        # "Class of 2028" is a graduation year, not when the internship happens
+        if not rx["terms"].search(rx["ignore_years"].sub(" ", title)):
+            return False
+        if rx["exclude_always"].search(title) or rx["exclude_locations"].search(job["location"] + " " + title):
+            return False
+        # "Technology Investment Banking" is a deal team, so topic words don't rule it out
+        return bool(rx["deal_team"].search(title)) or not rx["exclude_topics"].search(title)
+    return wanted
+
+
 # ---------- main ----------
 
 def main():
     cfg = json.load(open(FIRMS_FILE))
-    inc = re.compile(cfg["include"], re.I)
-    exc = re.compile(cfg["exclude"], re.I)
-    exc_loc = re.compile(cfg.get("exclude_locations") or "(?!x)x", re.I)
+    wanted = make_filter(cfg)
     state = json.load(open(SEEN_FILE)) if os.path.exists(SEEN_FILE) else {}
     seen = state.setdefault("seen", {})        # firm -> {posting id: title}
     fails = state.setdefault("fail_streak", {})  # firm -> consecutive failures
@@ -131,8 +149,7 @@ def main():
                      tags="warning", priority=2)
             continue
         fails[name] = 0
-        matches = [j for j in jobs if inc.search(j["title"]) and not exc.search(j["title"])
-                   and not exc_loc.search(j["location"] + " " + j["title"])]
+        matches = [j for j in jobs if wanted(j)]
         current[name] = matches
         # The first time a firm is reached, its open postings become the baseline (no alerts),
         # so a site that was blocked earlier doesn't flood you with old postings when it comes back.
@@ -157,7 +174,7 @@ def main():
         if baselined:
             print("Now also watching:", ", ".join(baselined))
         for name, j in new_found:
-            push(f"🆕 {name}: new posting",
+            push(f"🆕 {name}: new internship",
                  f"{j['title']}\n📍 {j['location']}", click=j["url"], priority=4)
 
     # files

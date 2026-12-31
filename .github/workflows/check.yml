@@ -2,7 +2,7 @@ name: Check job postings
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes (GitHub sometimes runs a few minutes late)
+    - cron: "7,22,37,52 * * * *"   # asks for every 15 min; GitHub often runs it hours apart. Off-peak minutes may help
   workflow_dispatch: {}       # adds a "Run workflow" button so you can test it any time
 
 permissions:
