@@ -2,6 +2,10 @@
 
 | Firm | Title | Location | Link |
 |---|---|---|---|
+| Bain Capital | 2028 Credit Summer Analyst | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Credit-Summer-Analyst_REQ_108450) |
+| Bain Capital | 2028 Real Estate Summer Analyst | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454) |
+| Bain Capital | 2028 Special Situations Summer Analyst | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440) |
+| Bain Capital | 2028 Summer Analyst, Path into Private Equity | Boston | [open](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1) |
 | Huntington | Capstone Partners - Summer Internship 2028 | 6 Locations | [open](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers | 2 Locations | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (California) | 2 Locations | [open](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) |
@@ -18,8 +22,4 @@
 | William Blair | 2028 Investment Banking Summer Analyst, Secondary Advisory | New York, New York | [open](https://www.williamblair.com/Careers/job-description?gh_jid=5279425007) |
 
 ## Could not check this run
-- Piper Sandler: HTTP Error 429: Too Many Requests
 - Morgan Stanley: HTTP Error 429: Too Many Requests
-- Guggenheim: HTTP Error 429: Too Many Requests
-- Ares Management: HTTP Error 429: Too Many Requests
-- Bain Capital: HTTP Error 429: Too Many Requests
