@@ -28,5 +28,6 @@
 
 ## Could not check this run
 - Morgan Stanley: HTTP Error 429: Too Many Requests
+- Guggenheim: HTTP Error 429: Too Many Requests
 - Ares Management: HTTP Error 429: Too Many Requests
 - Bain Capital: HTTP Error 429: Too Many Requests
