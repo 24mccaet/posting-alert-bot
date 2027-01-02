@@ -1,13 +1,13 @@
 {
  "fail_streak": {
-  "Ares Management": 4,
-  "Bain Capital": 4,
-  "Guggenheim": 2,
+  "Ares Management": 5,
+  "Bain Capital": 5,
+  "Guggenheim": 3,
   "Huntington": 0,
   "Lincoln International": 0,
-  "Morgan Stanley": 7,
+  "Morgan Stanley": 8,
   "Piper Sandler": 0,
-  "Wells Fargo": 0,
+  "Wells Fargo": 1,
   "William Blair": 0
  },
  "seen": {
